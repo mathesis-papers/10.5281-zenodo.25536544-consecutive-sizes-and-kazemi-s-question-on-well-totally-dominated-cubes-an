@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 84090,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "54b1e946a7425f8a01dd5a498b0fa32045d902df2518d0311e2fcd6bcd8d7240",
+      "sha256": "54b1e946a7425f8a01dd5a498b0fa32045d902df2518d0311e2fcd6bcd8d7240"
+    },
+    "source": {
+      "bytes": 10748,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "01de0d55d458b4f9a36e651af64b3fa32803577a74bb7fd6ebfe054250860be5",
+      "sha256": "01de0d55d458b4f9a36e651af64b3fa32803577a74bb7fd6ebfe054250860be5"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The bipartite characterization of Finbow, Hartnell and Nowakowski (1988) and the parity reduction of Verstraten (2014, Theorem 5.2) answer Kazemi's Question 6.1 (Contributions to Mathematics 13, 2026, p. 10) affirmatively for precisely the cubes of dimensions one through three. We determine a long interval of sizes of minimal total dominating sets in the (n+1)-cube. For n\\ge40 every integer from the minimum plus 192n^3 to the maximum minus 6n^{3/2} occurs. An isolated face fills gaps in the middle, and overlapping neighborhoods give the sharper bound near the maximum.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25536544",
+    "current_version": 1,
+    "doi": "10.5281/zenodo.25536545",
+    "kind": "note",
+    "lean_source": {
+      "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 84090,
+      "sha256": "54b1e946a7425f8a01dd5a498b0fa32045d902df2518d0311e2fcd6bcd8d7240",
+      "url": "/api/v1/collected-papers/kazemi-2026-well-totally-dominated-hypercubes/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T17:42:08.870242667Z",
+    "record": "kazemi-2026-well-totally-dominated-hypercubes",
+    "repository_name": "10.5281-zenodo.25536544-consecutive-sizes-and-kazemi-s-question-on-well-totally-dominated-cubes-an",
+    "source": {
+      "bytes": 10748,
+      "sha256": "01de0d55d458b4f9a36e651af64b3fa32803577a74bb7fd6ebfe054250860be5",
+      "url": "/api/v1/collected-papers/kazemi-2026-well-totally-dominated-hypercubes/files/source?version=1"
+    },
+    "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T17:42:08.870242667Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "kazemi-2026-well-totally-dominated-hypercubes"
+  }
+}

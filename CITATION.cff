@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-22"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/kazemi-2026-well-totally-dominated-hypercubes?version=1"
+doi: "10.5281/zenodo.25536545"
+license: "CC-BY-4.0"

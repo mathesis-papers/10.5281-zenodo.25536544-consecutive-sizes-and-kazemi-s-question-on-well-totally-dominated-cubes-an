@@ -1,0 +1,390 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Total domination of hypercubes; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Consecutive sizes and Kazemi's question on\\ well-totally-dominated cubes\\ An extension of results of Finbow, Hartnell and\\ Nowakowski and of Verstraten}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The bipartite characterization of Finbow, Hartnell and Nowakowski
+(1988) \cite{F} and the parity reduction of Verstraten (2014, Theorem~5.2)
+\cite{V} answer Kazemi's Question~6.1 \cite[p.~10]{K} affirmatively
+for precisely the cubes of dimensions one through three.
+We determine a long interval of sizes of minimal total dominating sets
+in the $(n+1)$-cube. For $n\ge40$ every integer from the minimum
+plus $192n^3$ to the maximum minus $6n^{3/2}$ occurs.
+An isolated face fills gaps in the middle, and overlapping neighborhoods
+give the sharper bound near the maximum.
+\end{abstract}
+
+\section{The two parity classes}
+
+Kazemi \cite[Question~6.1]{K} asks, ``Is there any well-totally-dominated
+hypercube?'' The answer is yes in dimensions one through three only. Already in the fourth
+cube, minimal total dominating sets can have sizes $4$, $6$ and $8$.
+We show that in high dimensions the attainable sizes contain a long
+interval (Theorems~\ref{dense} and~\ref{sharp}).
+Azarija \cite[Example]{A} observed that both vertices
+are indispensable in $Q_1$.
+
+A set \emph{dominates} a graph if each vertex outside the set has a
+neighbor in it. It \emph{totally dominates} if every vertex, including
+each member, has such a neighbor. Minimality in either case refers to
+inclusion. A graph without isolated vertices is \emph{well-totally-dominated}
+if all its minimal total dominating sets have equal size
+\cite[p.~10]{K}. Hartnell and Rall \cite{HR} introduced this condition,
+as recalled by Bahad{\i}r, Ekim and G\"oz\"upek \cite[p.~2]{BEG}.
+
+The cube $Q_d$ has binary words of length $d$ as vertices, adjacent
+when they differ in one bit. The sole vertex of $Q_0$ is the empty word.
+Azarija, Henning and Klav\v zar \cite[Theorem~1 and Corollary~12]{AHK}
+showed that the minimum size for total domination in $Q_d$ is twice
+the minimum size for domination in $Q_{d-1}$ for $d\ge2$. Their decomposition
+of the open neighborhoods \cite[pp.~5--6]{AHK} also lets us keep track
+of all inclusion-minimal sets.
+
+\begin{lemma}\label{pair}
+For $d\ge1$, minimal total dominating sets of $Q_d$ correspond bijectively
+to ordered pairs of minimal dominating sets of $Q_{d-1}$. The size of
+the former is the sum of the two sizes.
+\end{lemma}
+\begin{proof}
+For $i=0,1$, let $x_i$ be the word obtained from a vertex $x$ of $Q_{d-1}$
+by appending the unique bit that makes the number of ones congruent to
+$i$ modulo two. The neighbors of $x_i$ are precisely the $y_{1-i}$ for
+which $y=x$ or $y$ is adjacent to $x$. The first possibility flips the
+last bit, and the others flip one of the preceding bits.
+
+Thus a set $S$ totally dominates exactly when both sets
+$D_i=\{x:x_i\in S\}$ dominate $Q_{d-1}$. Each pair recovers $S$
+uniquely by taking the two indicated lifts. Taking a proper subset
+shrinks at least one factor, and either factor can be shrunk independently.
+Hence minimality is equivalent to minimality of both factors.
+The lifts are disjoint.
+\end{proof}
+
+Verstraten \cite[Theorem~5.2, pp.~16--17]{V} gives the parity reduction
+for coverings at distance one. By the characterization of Finbow, Hartnell and Nowakowski
+\cite{F}, restated by Topp \cite[Theorem~3.6.1, p.~80]{T},
+a connected bipartite graph has just one size of minimal dominating sets
+precisely for $K_1$, $C_4$ or a connected bipartite graph with one new
+leaf attached to each vertex. Among cubes these are $Q_0,Q_2,Q_1$,
+respectively. Higher cubes have no leaves. We give a constructive proof.
+
+\section{How many sizes occur?}
+
+\begin{theorem}\label{class}
+For $d\ge1$, the cube $Q_d$ is well-totally-dominated if and only if
+$d\le3$. The common sizes for $d=1,2,3$ are respectively $2,2,4$.
+For $d\ge2$, put $k=\lfloor\log_2 d\rfloor$. Every size
+\[
+  2^{d-1-r}+2^{d-1-s},\qquad 1\le r\le s\le k,
+\]
+occurs among minimal total dominating sets. These $\binom{k+1}{2}$
+sizes are distinct.
+\end{theorem}
+
+\begin{proof}
+In $Q_0$ and $Q_1$ the minimal dominating sets are singletons.
+In the four-cycle $Q_2$ a singleton misses its opposite vertex, and
+any two vertices dominate since each vertex has just one other
+vertex to which it is nonadjacent. Lemma~\ref{pair} gives the three
+common sizes.
+
+Now take $d\ge2$, write $m=d-1$ and fix $1\le r\le k$.
+Since $2^r-1\le m$, we can
+form an $r\times m$ binary matrix $H$ whose columns include every
+nonzero vector of $\mathbb F_2^r$ and no zero vector. Repeat the
+first column as needed. The columns include a basis, so the kernel
+$D$ has size $2^{m-r}$. Regard each word $x$ as a column vector.
+If $Hx\ne0$, flip a coordinate whose column is $Hx$. The product
+then becomes $Hx+Hx=0$, so $D$ dominates $Q_m$.
+Every flip from a word in $D$ leaves $D$, so deleting any member
+leaves that word undominated.
+
+Repeating the first column alternates the original code and its
+first-coordinate translate according to the parity of the extra bits.
+This is the construction in Mane and Waphare
+\cite[proof of Theorem~2, pp.~166--167]{M}.
+
+Choosing such kernels independently for $r$ and $s$ in Lemma~\ref{pair}
+gives the displayed sizes. For $r<s$ the binary expansion has two
+nonzero digits and recovers both exponents. For $r=s$ it has a single
+nonzero digit in position $m-r+1$, counting from zero. When $d\ge4$,
+both $1$ and $2$ are available, giving at least three sizes.
+\end{proof}
+
+For example, in $Q_3$ the even words and the pair $\{000,111\}$
+are the kernels for $r=1,2$, respectively. Pairing them in the two
+parity classes of $Q_4$ gives the intermediate size $4+2=6$.
+
+The positive cases also follow from Bre\v sar, Henning and Rall
+\cite[Observation~3.1, construction before Observation~3.3 and Theorem~4.4]{B}.
+The first two cubes are complete bipartite and $Q_3$ is $K_{4,4}$ minus
+a perfect matching, since only antipodes across the two classes fail to
+be adjacent, as in the construction of Gologranc et al.~\cite[Theorem~3.1]{C}.
+
+\section{Consecutive sizes}
+
+Write $S(G)$ for the set of sizes of minimal dominating sets and
+$T(G)$ for its total domination analogue. Write $\gamma(G)=\min S(G)$
+and $\Gamma(G)=\max S(G)$. For $n\ge1$, $\Gamma(Q_n)=2^{n-1}$
+by the equality of upper domination and independence for bipartite
+graphs due to Cockayne, Favaron, Payan and Thomason \cite{CF}
+(see also \cite[Theorem~2.4.6]{T}). Indeed, a parity class is independent and
+a perfect matching bounds every independent set by half the order.
+Lemma~\ref{pair} doubles both endpoints for $T(Q_{n+1})$.
+
+\begin{theorem}\label{dense}
+Let $n\ge1$. Let $A$ be the set of sizes either of minimal dominating sets
+of $Q_n$ or of minimal total dominating sets of $Q_{n+1}$. Every integer in
+\[
+  [\min A+192n^3,\ \max A-64n^3]
+\]
+belongs to $A$.
+\end{theorem}
+
+We first bound gaps in any finite simple graph, then use a face of
+the cube to fill them. All intervals below denote sets of integers.
+
+\begin{lemma}\label{gap}
+For a finite simple graph of maximum degree at most $n\ge2$,
+consecutive distinct sizes of minimal dominating sets differ by at most
+$n-1$. This bound is sharp.
+\end{lemma}
+\begin{proof}
+Start with a minimal dominating set of size $\Gamma(G)$ as the allowed
+vertices and allow the remaining vertices one at a time. The least
+size of a dominating set using allowed vertices decreases weakly
+from $\Gamma(G)$ to $\gamma(G)$. Each optimum is inclusion-minimal
+even without the restriction. If an optimum uses the newly allowed
+vertex $v$, choose an old allowed neighbor $u$ of $v$, which exists
+since the old choices dominate and exclude $v$. Replace $v$ by $u$
+and, for each other neighbor of $v$, one old choice dominating it.
+This preserves domination of $v$ and all its neighbors at a cost of
+at most $n$ choices in place of one. Thus the drop is at most $n-1$.
+The star with $n$ leaves has just the center and the full set of
+leaves as minimal dominating sets, attaining the bound.
+\end{proof}
+
+\begin{lemma}\label{face}
+For $h\ge4$ and $m=2^{h-4}$, every integer in $[4m,5m]$ is
+the size of an independent dominating set of $Q_h$.
+\end{lemma}
+\begin{proof}
+Fix the last two bits at zero, forming a face $F$. For any set $X$ of odd words in $F$, take $X$ and all even words
+having no neighbor in $X$. This set is independent. It dominates
+every even word, and every odd word outside $X$ has a retained even
+neighbor. Indeed, from inside $F$ flip a suffix bit, from a suffix
+$01$ or $10$ move to $11$, and from $11$ flip the first bit.
+
+Now let $X$ consist of all odd words of $F$ with first bit zero, together with any subset of
+the remaining odd words of $F$. Thus $m\le |X|\le 2m$.
+Every even word of $F$ has a neighbor in $X$ by flipping the first bit
+if it is one, or the second bit otherwise. Outside $F$, the neighbors
+of $X$ are the $2|X|$ distinct words obtained by flipping one suffix bit.
+
+The size is
+$|X|+8m-2m-2|X|=6m-|X|$, as required.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{dense}]
+For $n\le16$ the intervals are empty since $\max A\le2^n<192n^3$
+(the ratio $2^n/n^3$ increases from $n=4$ onward).
+For $n\ge17$ take $h$ to be the least integer of the same parity as
+$n$ with $2^{h-4}\ge n$. Then $2^h<64n$ and $c=n-h$ is even and at
+least four, since $2^{n-8}\ge n$. Write a vertex as $(x,y)$ with
+$h$ prefix and $c$ suffix bits. We will isolate the face $F_0$ with
+$y=0$ so that its contribution can vary independently.
+
+Number the suffix coordinates cyclically from $0$ to $c-1$.
+For each $i$ select all vertices with suffix having ones exactly
+at $i,i+1$ (modulo $c$) and prefix of parity $i\bmod 2$. Call their
+union $B$. It is independent, since distinct suffixes differ in at
+least two places and each fixed suffix uses just one parity.
+Every vertex of suffix weight one has a neighbor in $B$, since the
+two incident pairs use opposite parities. No vertex of $F_0$ is
+adjacent to $B$.
+
+Delete $B$ and its neighbors. What remains is the disjoint union
+of $F_0$ and a graph $R$, with no edges between them. Thus, writing
+$+$ for all pairwise sums,
+\[
+  \{|B|\}+S(Q_h)+S(R)\ \subseteq\ S(Q_n).
+\]
+Indeed, the union dominates, each member of $B$ is isolated in the
+union, and deleting a selected vertex of either remaining part
+leaves a vertex of that part undominated. By Lemmas~\ref{gap}
+and~\ref{face}, the intervals $|B|+[4m,5m]+s$ for $s\in S(R)$
+overlap successively, since $m=2^{h-4}\ge n$.
+
+Let $b=2^n-|V(R)|$. Counting the face and the closed neighborhoods
+of $B$ gives
+\[
+ b\le 2^h+(n+1)c\,2^{h-1}<64n^3.
+\]
+The upper end of the resulting interval is at least
+$\Gamma(R)\ge (2^n-b)/2$. Indeed, extend the larger parity class
+in $R$ to a maximal independent set, which necessarily dominates.
+
+For the lower end, put $g=\gamma(Q_n)$. The largest rank in
+Theorem~\ref{class} with $d=n+1$ gives $g\le 2^n/2^{\lfloor\log_2(n+1)\rfloor}
+<2^{n+1}/(n+1)$ by its kernel construction. Translate a minimum
+dominating set by adding a uniformly chosen binary word modulo two.
+The expected number of its vertices outside $R$ is $gb/2^n$, so some
+translate loses at most this many. Keep its vertices in $R$ and add
+every vertex of $R$ left undominated. Each lost vertex can account
+for at most $n$ such neighbors, giving
+\[
+  \gamma(R)\le g+ngb/2^n\le g+2b.
+\]
+Since $|B|+4m\le b$, the lower end is at most $g+3b$. This proves
+the assertion for $S(Q_n)$.
+
+Finally, add the interval just obtained to every element of $S(Q_n)$.
+Its length is at least $m\ge n$, so Lemma~\ref{gap} again ensures
+overlap. The lower and upper endpoints increase by $g$ and
+$2^{n-1}$, respectively. Lemma~\ref{pair} gives the assertion for
+$T(Q_{n+1})$.
+\end{proof}
+
+
+\section{Sizes near the maximum}
+
+Starting from all even vertices, we can insert odd vertices and
+remove their neighbors. When the neighborhoods overlap, the size
+decreases by less than $n-1$ per insertion. We use the overlap
+to prescribe the remainder modulo $n-1$.
+
+\begin{theorem}\label{sharp}
+For $n\ge40$ let $A$ be the set of sizes either of minimal dominating
+sets of $Q_n$ or of minimal total dominating sets of $Q_{n+1}$. Then
+every integer in
+\[
+ [\min A+192n^3,\ \max A-6n^{3/2}]
+\]
+belongs to $A$. In fact, for every integer $6n^{3/2}\le t\le64n^3$
+there is an independent dominating set of $Q_n$ of size $2^{n-1}-t$.
+\end{theorem}
+
+\begin{proof}
+As in Lemma~\ref{face}, take any set $X$ of odd vertices with last
+two bits zero and retain all even vertices outside its neighborhood
+$N(X)$. The resulting independent dominating set has deficit
+$|N(X)|-|X|$ from $2^{n-1}$.
+
+Choose an even center with last two bits zero and put $k$ of its
+neighbors in that face into $X$, where $1\le k\le n-2$.
+Their neighborhoods count the center $k$ times and each vertex
+obtained by flipping two of the chosen coordinates twice. All
+other neighbors occur once. Thus this group contributes
+\[
+ k(n-1)-f(k),\qquad f(k)=k-1+\binom{k}{2}
+\]
+to the deficit. Contributions add for centers at pairwise distance
+at least six, since their radius-two balls are disjoint.
+
+Fix $t$ in the stated range and put
+$q=\lceil(t+4)/(n-1)\rceil$ and $b=q(n-1)-t$.
+Then $4\le b\le n+2$ and $6\sqrt n\le q\le66n^2$.
+We have room for $q$ centers. Of $2^{n-3}$ possible even centers
+in the face, each choice rules out at most
+$1+\binom{n-2}{2}+\binom{n-2}{4}<n^4/10$ choices, counting itself.
+Now $2^{n-3}>7n^6$ at $n=40$ and the ratio increases since
+$(41/40)^6<2$. Hence greedy selection suffices.
+
+Choose the largest positive $k$ with $f(k)\le b-4$.
+Then $k\le\sqrt{2n}\le n-2$, and
+$4\le b-f(k)\le k+4$ since $f(k+1)-f(k)=k+1$.
+Every integer $a\ge4$ is a sum of twos and fives using at most $a$
+vertices in groups of sizes two and three, respectively. Indeed,
+$f(2)=2$, $f(3)=5$, and for odd $a$ we first take one five.
+Thus we can realize total overlap $b$ using the group of size $k$
+and these smaller groups on at most $2k+4\le6\sqrt n$ vertices
+of $X$ altogether. Fill out $X$ to $q$ vertices with groups of
+size one, which have zero overlap. Using one center per group gives
+deficit $q(n-1)-b=t$.
+
+This proves the assertion about independent sets. For total domination,
+pair each such set with a full parity class in Lemma~\ref{pair},
+preserving the deficit from the maximum. These sizes meet
+the interval of Theorem~\ref{dense} at deficit $64n^3$.
+\end{proof}
+
+\paragraph{Scope.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean}{Lean classification theorem}
+proves the classification for $d\ge1$. Its proof checks the three
+small dimensions by finite enumeration. For $d\ge4$ it uses the words
+of even parity on the first $d-1$ bits and the words with the first
+three bits equal, of sizes $2^{d-1}$ and $2^{d-2}$ respectively.
+Lemma~\ref{pair}, the general size formula and the interval results
+have written proofs. 
+Kazemi's separate Conjecture~6.1 on total dominator coloring
+\cite[p.~10]{K} is proved in an unrefereed preprint by Gebendorfer \cite[Theorem~4.3]{G}.
+
+\begin{thebibliography}{99}
+\bibitem{A} J. Azarija, \emph{Total domination number of the Cube graph}, OEIS A247181, revision 5, 22 November 2014.
+\url{https://oeis.org/history/view?seq=A247181&v=5}.
+\bibitem{AHK} J. Azarija, M. A. Henning and S. Klav\v zar,
+\emph{(Total) Domination in Prisms}, Electron. J. Combin. \textbf{24}(1)
+(2017), \#P1.19. \url{https://doi.org/10.37236/6288}.
+\bibitem{BEG} S. Bahad{\i}r, T. Ekim and D. G\"oz\"upek,
+\emph{Well-Totally-Dominated Graphs} (2020).
+\url{https://arxiv.org/abs/2010.02341v1}.
+\bibitem{B} B. Bre\v sar, M. A. Henning and D. F. Rall,
+\emph{Total Dominating Sequences in Graphs} (2016).
+\url{https://arxiv.org/abs/1601.07525v1}.
+\bibitem{CF} E. J. Cockayne, O. Favaron, C. Payan and A. G. Thomason,
+\emph{Contributions to the theory of domination, independence and
+irredundance in graphs}, Discrete Math. \textbf{33} (1981), 249--258.
+\url{https://doi.org/10.1016/0012-365X(81)90268-5}.
+\bibitem{F} A. Finbow, B. Hartnell and R. Nowakowski,
+\emph{Well-dominated graphs: a collection of well-covered ones},
+Ars Combin. \textbf{25A} (1988), 5--10.
+\bibitem{C} T. Gologranc, M. Jakovac, T. Kos and T. Marc,
+\emph{On graphs with equal total domination and Grundy total domination number}
+(2019). \url{https://arxiv.org/abs/1906.12235v1}.
+\bibitem{G} J. Gebendorfer, \emph{Total dominator colorings of hypercubes
+of dimension $2^n+1$}, preprint, 14 October 2026.
+\url{https://doi.org/10.13140/RG.2.2.31321.28006}.
+\bibitem{HR} B. Hartnell and D. F. Rall, \emph{On graphs in which
+every minimal total dominating set is minimum}, Congr. Numer.
+(1997), 109--118.
+\bibitem{K} A. P. Kazemi, \emph{Total Dominator Coloring of the Hypercube
+$Q_{2^n}$}, Contrib. Math. \textbf{13} (2026), 1--10.
+\url{https://doi.org/10.47443/cm.2025.102}.
+\bibitem{M} S. A. Mane and B. N. Waphare,
+\emph{On independent and $(d,n)$-domination numbers of hypercubes},
+AKCE Int. J. Graphs Comb. \textbf{9}(2) (2012), 161--168.
+\bibitem{T} J. Topp, \emph{Domination, independence and irredundance
+in graphs}, Dissertationes Math. \textbf{342} (1995).
+\href{https://www.researchgate.net/publication/266213067_Domination_independence_and_irredundance_in_graphs}{Full text}.
+\bibitem{V} K. P. F. Verstraten, \emph{A Generalization of the Football
+Pool Problem}, Tilburg University, 28 February 2014.
+\url{https://oeis.org/A238305/a238305.pdf}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

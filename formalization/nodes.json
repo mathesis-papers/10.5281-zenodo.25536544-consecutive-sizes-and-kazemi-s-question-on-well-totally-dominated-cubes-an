@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:kazemi-2026-well-totally-dominated-hypercubes:1:s1",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+      },
+      "lineage": "collected:kazemi-2026-well-totally-dominated-hypercubes:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kazemi-2026-well-totally-dominated-hypercubes",
+      "scope": "in_scope",
+      "statement": "For $d\\ge1$, minimal total dominating sets of $Q_d$ correspond bijectively\nto ordered pairs of minimal dominating sets of $Q_{d-1}$. The size of\nthe former is the sum of the two sizes.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+      "toolchain": null,
+      "version": 1,
+      "work": "kazemi-2026-well-totally-dominated-hypercubes"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:kazemi-2026-well-totally-dominated-hypercubes:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+      },
+      "lineage": "collected:kazemi-2026-well-totally-dominated-hypercubes:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kazemi-2026-well-totally-dominated-hypercubes",
+      "scope": "in_scope",
+      "statement": "For $d\\ge1$, the cube $Q_d$ is well-totally-dominated if and only if\n$d\\le3$. The common sizes for $d=1,2,3$ are respectively $2,2,4$.\nFor $d\\ge2$, put $k=\\lfloor\\log_2 d\\rfloor$. Every size\n\\[\n  2^{d-1-r}+2^{d-1-s},\\qquad 1\\le r\\le s\\le k,\n\\]\noccurs among minimal total dominating sets. These $\\binom{k+1}{2}$\nsizes are distinct.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+      "toolchain": null,
+      "version": 1,
+      "work": "kazemi-2026-well-totally-dominated-hypercubes"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:kazemi-2026-well-totally-dominated-hypercubes:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+      },
+      "lineage": "collected:kazemi-2026-well-totally-dominated-hypercubes:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kazemi-2026-well-totally-dominated-hypercubes",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge1$. Let $A$ be the set of sizes either of minimal dominating sets\nof $Q_n$ or of minimal total dominating sets of $Q_{n+1}$. Every integer in\n\\[\n  [\\min A+192n^3,\\ \\max A-64n^3]\n\\]\nbelongs to $A$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+      "toolchain": null,
+      "version": 1,
+      "work": "kazemi-2026-well-totally-dominated-hypercubes"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:kazemi-2026-well-totally-dominated-hypercubes:1:s4",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+      },
+      "lineage": "collected:kazemi-2026-well-totally-dominated-hypercubes:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kazemi-2026-well-totally-dominated-hypercubes",
+      "scope": "in_scope",
+      "statement": "For a finite simple graph of maximum degree at most $n\\ge2$,\nconsecutive distinct sizes of minimal dominating sets differ by at most\n$n-1$. This bound is sharp.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+      "toolchain": null,
+      "version": 1,
+      "work": "kazemi-2026-well-totally-dominated-hypercubes"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:kazemi-2026-well-totally-dominated-hypercubes:1:s5",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+      },
+      "lineage": "collected:kazemi-2026-well-totally-dominated-hypercubes:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kazemi-2026-well-totally-dominated-hypercubes",
+      "scope": "in_scope",
+      "statement": "For $h\\ge4$ and $m=2^{h-4}$, every integer in $[4m,5m]$ is\nthe size of an independent dominating set of $Q_h$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+      "toolchain": null,
+      "version": 1,
+      "work": "kazemi-2026-well-totally-dominated-hypercubes"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:kazemi-2026-well-totally-dominated-hypercubes:1:s6",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Combinatorics/Graph/Domination/HypercubeWellTotalDomination.lean"
+      },
+      "lineage": "collected:kazemi-2026-well-totally-dominated-hypercubes:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kazemi-2026-well-totally-dominated-hypercubes",
+      "scope": "in_scope",
+      "statement": "For $n\\ge40$ let $A$ be the set of sizes either of minimal dominating\nsets of $Q_n$ or of minimal total dominating sets of $Q_{n+1}$. Then\nevery integer in\n\\[\n [\\min A+192n^3,\\ \\max A-6n^{3/2}]\n\\]\nbelongs to $A$. In fact, for every integer $6n^{3/2}\\le t\\le64n^3$\nthere is an independent dominating set of $Q_n$ of size $2^{n-1}-t$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten",
+      "toolchain": null,
+      "version": 1,
+      "work": "kazemi-2026-well-totally-dominated-hypercubes"
+    }
+  ]
+}
